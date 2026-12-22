@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2485-find-the-pivot-integer](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2485-find-the-pivot-integer) |
