@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2485-find-the-pivot-integer](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2485-find-the-pivot-integer) |
+| [3894-traffic-signal-color](https://github.com/VishwasK07/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1446-consecutive-characters](https://github.com/VishwasK07/Leetcode_Problems/tree/master/1446-consecutive-characters) |
 | [1544-make-the-string-great](https://github.com/VishwasK07/Leetcode_Problems/tree/master/1544-make-the-string-great) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3894-traffic-signal-color](https://github.com/VishwasK07/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/VishwasK07/Leetcode_Problems/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3894-traffic-signal-color](https://github.com/VishwasK07/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
