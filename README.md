@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0509-fibonacci-number](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [2485-find-the-pivot-integer](https://github.com/VishwasK07/Leetcode_Problems/tree/master/2485-find-the-pivot-integer) |
 | [3894-traffic-signal-color](https://github.com/VishwasK07/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0024-swap-nodes-in-pairs) |
+| [0509-fibonacci-number](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 ## Database
 |  |
 | ------- |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0647-palindromic-substrings) |
 ## Monotonic Stack
 |  |
@@ -255,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0278-first-bad-version) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/VishwasK07/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
